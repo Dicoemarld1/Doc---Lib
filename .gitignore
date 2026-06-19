@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Uploaded files (don't commit user data)
+uploads/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+
+# Document metadata (runtime data)
+documents.json
